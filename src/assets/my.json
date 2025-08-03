@@ -1,0 +1,196 @@
+[
+  {
+    
+    "title": "Frontend Developer",
+    "location": "New York, NY",
+    "jobType": "Full-time",
+    "category": "Software Engineering",
+    "applicationDeadline": "2025-08-15",
+    "description": "We are seeking a Frontend Developer skilled in React and modern JavaScript.",
+    "company": "TechNova Inc.",
+    "requiremenytsresponsiblities": "Develop UI components, collaborate with UX designers, write clean and scalable code.",
+    "status": "Open",
+    "hr_email": "hr@technova.com",
+    "h_rname": "Sarah Johnson",
+    "company_logo": "https://i.ibb.co/7xhLt4Cz/imgi-368-3d-facebook-logo-icon-blue-color-free-png.png",
+    "salaryRange": {
+      "min": 60000,
+      "max": 90000,
+      "currency": "USD"
+    }
+  },
+  {
+    
+    "title": "Marketing Coordinator",
+    "location": "London, UK",
+    "jobType": "Part-time",
+    "category": "Marketing",
+    "applicationDeadline": "2025-08-30",
+    "description": "Assist in marketing campaign planning and social media content creation.",
+    "company": "BrightWave Media",
+    "requiremenytsresponsiblities": "Create content, manage social platforms, analyze campaign performance.",
+    "status": "Open",
+    "hr_email": "careers@brightwave.co.uk",
+    "h_rname": "James Turner",
+    "company_logo": "https://i.ibb.co/7xhLt4Cz/imgi-368-3d-facebook-logo-icon-blue-color-free-png.png",
+    "salaryRange": {
+      "min": 25000,
+      "max": 35000,
+      "currency": "GBP"
+    }
+  },
+  {
+    
+    "title": "Data Analyst",
+    "location": "Berlin, Germany",
+    "jobType": "Remote",
+    "category": "Data & Analytics",
+    "applicationDeadline": "2025-09-10",
+    "description": "Analyze large datasets to extract insights and drive business decisions.",
+    "company": "InsightGen",
+    "requiremenytsresponsiblities": "Prepare dashboards, perform statistical analysis, present findings.",
+    "status": "Open",
+    "hr_email": "jobs@insightgen.de",
+    "h_rname": "Lena Schmidt",
+    "company_logo": "https://i.ibb.co/7xhLt4Cz/imgi-368-3d-facebook-logo-icon-blue-color-free-png.png",
+    "salaryRange": {
+      "min": 50000,
+      "max": 75000,
+      "currency": "EUR"
+    }
+  },
+  {
+    
+    "title": "Graphic Designer",
+    "location": "Toronto, Canada",
+    "jobType": "Contract",
+    "category": "Design",
+    "applicationDeadline": "2025-08-28",
+    "description": "Design marketing materials and UI assets.",
+    "company": "PixelCraft Studio",
+    "requiremenytsresponsiblities": "Create graphics, collaborate with content team, maintain brand consistency.",
+    "status": "Open",
+    "hr_email": "design@pixelcraft.ca",
+    "h_rname": "Amanda Lee",
+    "company_logo": "https://i.ibb.co/7xhLt4Cz/imgi-368-3d-facebook-logo-icon-blue-color-free-png.png",
+    "salaryRange": {
+      "min": 40000,
+      "max": 55000,
+      "currency": "CAD"
+    }
+  },
+  {
+    "title": "Project Manager",
+    "location": "Sydney, Australia",
+    "jobType": "Full-time",
+    "category": "Management",
+    "applicationDeadline": "2025-09-05",
+    "description": "Manage software development projects and ensure timely delivery.",
+    "company": "NextPhase Solutions",
+    "requiremenytsresponsiblities": "Define milestones, lead team meetings, communicate with stakeholders.",
+    "status": "Open",
+    "hr_email": "pm@nextphase.com.au",
+    "h_rname": "Daniel Walker",
+    "company_logo": "https://i.ibb.co/7xhLt4Cz/imgi-368-3d-facebook-logo-icon-blue-color-free-png.png",
+    "salaryRange": {
+      "min": 80000,
+      "max": 110000,
+      "currency": "AUD"
+    }
+  },
+  {
+    "title": "Customer Support Specialist",
+    "location": "Dublin, Ireland",
+    "jobType": "Full-time",
+    "category": "Customer Service",
+    "applicationDeadline": "2025-08-20",
+    "description": "Provide customer support via chat, email, and phone.",
+    "company": "Helpster Ltd.",
+    "requiremenytsresponsiblities": "Resolve issues, update documentation, ensure customer satisfaction.",
+    "status": "Open",
+    "hr_email": "support@helpster.ie",
+    "h_rname": "Ciara Murphy",
+    "company_logo": "https://i.ibb.co/7xhLt4Cz/imgi-368-3d-facebook-logo-icon-blue-color-free-png.png",
+    "salaryRange": {
+      "min": 30000,
+      "max": 42000,
+      "currency": "EUR"
+    }
+  },
+  {
+    "title": "DevOps Engineer",
+    "location": "Austin, TX",
+    "jobType": "Full-time",
+    "category": "IT Operations",
+    "applicationDeadline": "2025-09-01",
+    "description": "Maintain CI/CD pipelines and cloud infrastructure.",
+    "company": "CloudCore Systems",
+    "requiremenytsresponsiblities": "Automate deployments, monitor systems, optimize cloud services.",
+    "status": "Open",
+    "hr_email": "ops@cloudcore.io",
+    "h_rname": "Mark Evans",
+    "company_logo": "https://i.ibb.co/7xhLt4Cz/imgi-368-3d-facebook-logo-icon-blue-color-free-png.png",
+    "salaryRange": {
+      "min": 85000,
+      "max": 115000,
+      "currency": "USD"
+    }
+  },
+  {
+    "title": "HR Executive",
+    "location": "Mumbai, India",
+    "jobType": "Full-time",
+    "category": "Human Resources",
+    "applicationDeadline": "2025-08-22",
+    "description": "Handle recruitment, employee engagement, and HR operations.",
+    "company": "PeopleFirst Pvt Ltd.",
+    "requiremenytsresponsiblities": "Conduct interviews, onboard new hires, manage HRMS.",
+    "status": "Open",
+    "hr_email": "hr@peoplefirst.in",
+    "h_rname": "Ritika Sharma",
+    "company_logo": "https://i.ibb.co/7xhLt4Cz/imgi-368-3d-facebook-logo-icon-blue-color-free-png.png",
+    "salaryRange": {
+      "min": 400000,
+      "max": 700000,
+      "currency": "INR"
+    }
+  },
+  {
+    "title": "Cybersecurity Analyst",
+    "location": "Tel Aviv, Israel",
+    "jobType": "Full-time",
+    "category": "Cybersecurity",
+    "applicationDeadline": "2025-09-12",
+    "description": "Protect systems against threats and respond to incidents.",
+    "company": "SecureNet",
+    "requiremenytsresponsiblities": "Monitor networks, conduct audits, analyze vulnerabilities.",
+    "status": "Open",
+    "hr_email": "careers@securenet.co.il",
+    "h_rname": "Noam Cohen",
+    "company_logo": "https://i.ibb.co/7xhLt4Cz/imgi-368-3d-facebook-logo-icon-blue-color-free-png.png",
+    "salaryRange": {
+      "min": 20000,
+      "max": 28000,
+      "currency": "ILS"
+    }
+  },
+  {
+    "title": "AI Researcher",
+    "location": "Tokyo, Japan",
+    "jobType": "Research",
+    "category": "Artificial Intelligence",
+    "applicationDeadline": "2025-09-30",
+    "description": "Research and develop deep learning models.",
+    "company": "Neuronix Lab",
+    "requiremenytsresponsiblities": "Publish papers, collaborate with academic partners, build prototypes.",
+    "status": "Open",
+    "hr_email": "research@neuronix.jp",
+    "h_rname": "Yuki Tanaka",
+    "company_logo": "https://i.ibb.co/7xhLt4Cz/imgi-368-3d-facebook-logo-icon-blue-color-free-png.png",
+    "salaryRange": {
+      "min": 7000000,
+      "max": 10000000,
+      "currency": "JPY"
+    }
+  }
+]
